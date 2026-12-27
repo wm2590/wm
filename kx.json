@@ -216,6 +216,15 @@
       "changeable": 0
     },
     {
+      "key": "4KAV-PY",
+      "name": "🎯艾未┃4K",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/4kav-jz.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "4KAV",
       "name": "🎯艾微┃4K",
       "logo": "https://4k-av.com/apple-touch-icon.png",
