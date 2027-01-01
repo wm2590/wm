@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg;md5;a04d6d7aaf9256629c06116f457d8901",
   "wallpaper": "https://bing.img.run/rand.php",
   "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
   "sites": [
@@ -29,7 +29,7 @@
     },
     {
       "key": "Wexconfig",
-      "name": "🎲二小┃配置",
+      "name": "🎲配置┃中心",
       "type": 3,
       "api": "csp_PanConfigGuard",
       "searchable": 0,
@@ -38,6 +38,27 @@
       "style": {
         "type": "list"
       }
+    },
+    {
+      "name": "🐼经典┃推荐",
+      "key": "Xxxg",
+      "type": 3,
+      "api": "csp_XxxgAmns",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "Xxxg"
+    },
+    {
+      "name": "🐼下饭┃推荐",
+      "key": "Xfdh",
+      "type": 3,
+      "api": "csp_XfdhAmns",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
     },
     {
       "key": "Doubana",
@@ -195,37 +216,85 @@
       "changeable": 0
     },
     {
-      "name": "🔥经典┃推荐",
-      "key": "Xxxg",
+      "key": "4KAV-PY",
+      "name": "🎯艾未┃4K",
       "type": 3,
-      "api": "csp_XxxgAmns",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": "Xxxg"
-    },
-    {
-      "name": "🔥下饭┃推荐",
-      "key": "Xfdh",
-      "type": 3,
-      "api": "csp_XfdhAmns",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
-      "name": "🔥短剧┃推荐",
-      "key": "Hgdh",
-      "type": 3,
-      "api": "csp_HgdhAmns",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/4kav-jz.py",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0,
-      "genre": "shortdrama",
-      "ext": "Hgdh"
+      "filterable": 0
+    },
+    {
+      "key": "duoduo-jz",
+      "name": "🎯多哆┃4K",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/duoduo-jz.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "4KAV",
+      "name": "🎯艾微┃4K",
+      "logo": "https://4k-av.com/apple-touch-icon.png",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "playerType": "2",
+      "api": "csp_XBPQ",
+      "jar": "./XYQ.jar",
+      "ext": {
+        "作者": "金哲",
+        "站名": "4KAV",
+        "请求头": "Accept-Language$zh-CN,zh;q=0.9&&Accept$text/html,application/xhtml+xml&&User-Agent$Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1",
+        "编码": "UTF-8",
+        "主页url": "https://4k-av.com/",
+        "首页": "120",
+        "起始页": "1",
+        "数组": "tags\">&&</a>",
+        "标题": "alt=\"&&海报",
+        "图片": "src=\"&&\"",
+        "副标题": "标签:&&</label>",
+        "链接": "href=\"&&\"",
+        "影片年代": "年份:&&</a>",
+        "影片地区": "片长:&&</label>",
+        "影片类型": "标签:&&</div>",
+        "状态": "videodetail\">&&</label>",
+        "简介": "name=\"description\" content=\"&&\"",
+        "线路数组": "videoinfo\">&&</div>",
+        "线路标题": "HDR 直连",
+        "导演": "定制",
+        "演员": "HDR 直连",
+        "播放二次截取": "infomain\">&&reidnull[替换:href>>rtlist\"><img<span>第1集</span>src#poster.jpg>>\"</li></ul>]",
+        "播放数组": "rtlist\">&&</ul>",
+        "倒序": "0",
+        "播放列表": "<img&&</li>[替换:screenshot.jpg>>空]",
+        "播放标题": "<span*>&&</span>",
+        "播放链接": "src=\"&&\"",
+        "跳转播放链接": "<source src=\"&&\"",
+        "搜索请求头": "Accept-Language$zh-CN,zh;q=0.9&&Accept$text/html,application/xhtml+xml&&User-Agent$Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1",
+        "搜索url": "https://4k-av.com/s?u={wd}",
+        "搜索模式": "1",
+        "搜索数组": "tags\">&&</a>",
+        "搜索标题": "alt=\"&&海报",
+        "搜索图片": "src=\"&&\"",
+        "搜索副标题": "标签:&&</label>",
+        "搜索链接": "href=\"&&\"",
+        "分类url": "https://4k-av.com/{cateId}/",
+        "分类": "恐怖&电影&剧集&国剧&韩剧&动作&剧情&冒险&喜剧&战争&犯罪&科幻&动画&纪录片",
+        "分类值": "tag/恐怖&movie&tv&tag/国产剧&tag/韩剧&tag/动作&tag/剧情&tag/冒险&tag/喜剧&tag/战争&tag/犯罪&tag/科幻&tag/动画&tag/纪录片"
+      }
+    },
+    {
+      "key": "hongguo_tv",
+      "name": "🔥红果┃短剧",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/hongguo_tv_fixed.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
     },
     {
       "key": "bilibili",
@@ -243,6 +312,34 @@
       "ext": {
         "json": "https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--47a8ff0e68559a89a9a75b37d09a2b0854dc5a8a/bili001.txt"
       }
+    },
+    {
+      "key": "kaixin_jz",
+      "name": "🔥开心┃秒播",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/kaixin-jz.py",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "gulu-jz",
+      "name": "🔥咕噜┃秒播",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/gulu-jz.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "WexHanXiaoQuan",
+      "name": "🔥韩剧┃秒播",
+      "type": 3,
+      "api": "csp_WexAiHanXiaoQuanGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
     },
     {
       "key": "WexAiGuaZi",
@@ -281,55 +378,109 @@
       "changeable": 0
     },
     {
-      "key": "4KAV",
-      "name": "🔥艾微┃4K",
-      "logo": "https://4k-av.com/apple-touch-icon.png",
+      "key": "WexAiPingGuo",
+      "name": "💥苹果┃秒播",
       "type": 3,
+      "api": "csp_WexAiPingGuoGuard",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
-      "playerType": "2",
-      "api": "csp_XBPQ",
-      "jar": "./XYQ.jar",
+      "changeable": 0
+    },
+    {
+      "key": "WexAiJuZhi",
+      "name": "💥橘汁┃秒播",
+      "type": 3,
+      "api": "csp_WexAiJuZhiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "下饭",
+      "name": "💥下饭┃秒播",
+      "type": 3,
+      "api": "csp_WexAiJuXiaFanGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "AppV7 | 大师兄",
+      "name": "💥师兄┃秒播",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
       "ext": {
-        "作者": "金哲",
-        "站名": "4KAV",
-        "请求头": "Accept-Language$zh-CN,zh;q=0.9&&Accept$text/html,application/xhtml+xml&&User-Agent$Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1",
-        "编码": "UTF-8",
-        "主页url": "https://4k-av.com/",
-        "首页": "120",
-        "起始页": "1",
-        "数组": "tags\">&&</a>",
-        "标题": "alt=\"&&海报",
-        "图片": "src=\"&&\"",
-        "副标题": "标签:&&</label>",
-        "链接": "href=\"&&\"",
-        "影片年代": "年份:&&</a>",
-        "影片地区": "片长:&&</label>",
-        "影片类型": "标签:&&</div>",
-        "状态": "videodetail\">&&</label>",
-        "简介": "cnline\">&&</p >",
-        "线路数组": "videoinfo\">&&</div>",
-        "线路标题": "艾薇",
-        "播放二次截取": "infomain\">&&reidnull[替换:href>>rtlist\"><img<span>第1集</span>src#poster.jpg>>\"</li></ul>]",
-        "播放数组": "rtlist\">&&</ul>",
-        "倒序": "0",
-        "播放列表": "<img&&</li>[替换:screenshot.jpg>>空]",
-        "播放标题": "<span*>&&</span>",
-        "播放链接": "src=\"&&\"",
-        "跳转播放链接": "<source src=\"&&\"",
-        "搜索请求头": "Accept-Language$zh-CN,zh;q=0.9&&Accept$text/html,application/xhtml+xml&&User-Agent$Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1",
-        "搜索url": "https://4k-av.com/s?u={wd}",
-        "搜索模式": "1",
-        "搜索数组": "tags\">&&</a>",
-        "搜索标题": "alt=\"&&海报",
-        "搜索图片": "src=\"&&\"",
-        "搜索副标题": "标签:&&</label>",
-        "搜索链接": "href=\"&&\"",
-        "分类url": "https://www.4k-av.com/{cateId}/page-{catePg}.html",
-        "分类": "恐怖&电影&剧集&国剧&韩剧&动作&剧情&冒险&喜剧&战争&犯罪&科幻&动画&纪录片",
-        "分类值": "tag/恐怖&movie&tv&tag/国产剧&tag/韩剧&tag/动作&tag/剧情&tag/冒险&tag/喜剧&tag/战争&tag/犯罪&tag/科幻&tag/动画&tag/纪录片"
-      }
+        "config": "AppV7Dsx",
+        "proxyImg": false
+      },
+      "timeout": 120
+    },
+    {
+      "key": "AppV7 | 粉猪追剧",
+      "name": "💥粉猪┃秒播",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Fz",
+        "proxyImg": false
+      },
+      "timeout": 120
+    },
+    {
+      "key": "AppV7 | 小柚子",
+      "name": "💥柚子┃秒播",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Xyz",
+        "proxyImg": false
+      },
+      "timeout": 120
+    },
+    {
+      "key": "AppV7 | 蒙太奇",
+      "name": "💥太奇┃秒播",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Mtq",
+        "proxyImg": false
+      },
+      "timeout": 120
+    },
+    {
+      "key": "AppV7 | 小黄人",
+      "name": "💥黄人┃秒播",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Xhr",
+        "proxyImg": false
+      },
+      "timeout": 120
+    },
+    {
+      "key": "AppV7 | 追剧达人",
+      "name": "💥追剧┃秒播",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Zjdr",
+        "proxyImg": false
+      },
+      "timeout": 120
     },
     {
       "key": "LiveAiHuYa",
@@ -352,6 +503,7 @@
       "name": "☘️木偶┃搜索",
       "type": 4,
       "api": "http://8.148.8.17:8082/video/mogg",
+      "hide": 1,
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
@@ -364,6 +516,7 @@
       "name": "☘️哔里┃影视",
       "type": 4,
       "api": "http://8.148.8.17:8082/video/bilibilivideo",
+      "hide": 1,
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -376,6 +529,7 @@
       "name": "☘️哔里┃综合",
       "type": 4,
       "api": "http://8.148.8.17:8082/video/bilibilizonghe",
+      "hide": 1,
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -388,6 +542,7 @@
       "name": "☘️影力┃汇聚",
       "type": 4,
       "api": "http://8.148.8.17:8082/video/yinghui2",
+      "hide": 1,
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
@@ -400,6 +555,7 @@
       "name": "☘️观影┃搜索",
       "type": 4,
       "api": "http://8.148.8.17:8082/video/xiaoshenke",
+      "hide": 1,
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -412,36 +568,42 @@
       "key": "115推送",
       "name": "☘️115┃搜索",
       "type": 4,
+      "hide": 1,
       "api": "https://so.yinpai.xyz/api.php?type=115"
     },
     {
       "key": "夸克推送",
       "name": "☘️夸克┃搜索",
       "type": 4,
+      "hide": 1,
       "api": "https://so.yinpai.xyz/api.php?type=quark"
     },
     {
       "key": "百度推送",
       "name": "☘️百度┃搜索",
       "type": 4,
+      "hide": 1,
       "api": "https://so.yinpai.xyz/api.php?type=baidu"
     },
     {
       "key": "UC推送",
       "name": "☘️优熙┃搜索",
       "type": 4,
+      "hide": 1,
       "api": "https://so.yinpai.xyz/api.php?type=uc"
     },
     {
       "key": "天翼推送",
       "name": "☘️天翼┃搜索",
       "type": 4,
+      "hide": 1,
       "api": "https://so.yinpai.xyz/api.php?type=tianyi"
     },
     {
       "key": "123推送",
       "name": "☘️123┃搜索",
       "type": 4,
+      "hide": 1,
       "api": "https://so.yinpai.xyz/api.php?type=123"
     },
     {
@@ -509,6 +671,16 @@
       }
     },
     {
+      "key": "xingchen_music_jz",
+      "name": "🎶星尘┃音乐",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/xingchen-music-jz.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
       "key": "MusicAiIKtv",
       "name": "🎶KTV┃音乐",
       "type": 3,
@@ -544,6 +716,7 @@
       "key": "SoAiHaiYin",
       "name": "☘️盘搜┃综合",
       "type": 3,
+      "hide": 1,
       "api": "csp_SoAiHaiYinGuard",
       "searchable": 1,
       "changeable": 0
@@ -552,6 +725,7 @@
       "key": "SoAiPanSoo",
       "name": "☘️九七┃综合",
       "type": 3,
+      "hide": 1,
       "api": "csp_SoAiPanSooGuard",
       "searchable": 1,
       "changeable": 0
@@ -560,6 +734,7 @@
       "key": "SoAiAiPanSo",
       "name": "☘️爱盘┃综合",
       "type": 3,
+      "hide": 1,
       "api": "csp_SoAiAiPanSoGuard",
       "searchable": 1,
       "changeable": 0
@@ -568,6 +743,7 @@
       "key": "SoKaKa",
       "name": "☘️卡卡┃综合",
       "type": 3,
+      "hide": 1,
       "api": "csp_SoKaKaGuard",
       "searchable": 1,
       "changeable": 0
@@ -576,6 +752,7 @@
       "key": "SoAiQuanPanGuard",
       "name": "☘️全盘┃综合",
       "type": 3,
+      "hide": 1,
       "api": "csp_SoAiQuanPanGuard",
       "searchable": 1,
       "changeable": 0
@@ -826,28 +1003,111 @@
   ],
   "lives": [
     {
-      "name": "Kimentanm",
+      "name": "💢华视界TV|央视卫视高码",
       "type": 0,
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2
+      "url": "https://jinzhe333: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@raw.githubusercontent.com/jinzhe333/jin/main/huashijie-web-51.m3u",
+      "ua": "okhttp/3.15",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "综合直播",
+      "name": "💢4K央卫视满血HDR5.1|四川移动域名版|上海电信|咪咕体育|台湾松视|直播",
       "type": 0,
+      "url": "https://9507.kstore.space/pg.7168/lib/4K%E5%A4%AE%E5%8D%AB%E8%A7%86%E6%BB%A1%E8%A1%80HDR5.1%E4%B8%8A%E6%B5%B7%E7%94%B5%E4%BF%A1%E5%9B%9B%E5%B7%9D%E6%88%90%E9%83%BD%E7%94%B5%E4%BF%A1%E5%92%AA%E5%92%95%E4%BD%93%E8%82%B2%E6%96%AF%E7%8E%9B%E7%89%B9%E5%8F%B0%E6%B9%BE%E6%9D%BE%E8%A7%86%E7%9B%B4%E6%92%AD.txt",
+      "ua": "okhttp/3.15",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "IPTV|裤👖佬|央卫视|体育直播|港澳台",
+      "type": 0,
+      "url": "https://iptv.445569.xyz/live.m3u",
+      "ua": "okhttp",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "http://127.0.0.1:10079/p/0/proxy/https://gcore.jsdelivr.net/gh/taksssss/tv/icon/.png/{name}.png",
+      "catchup": {
+        "type": "append",
+        "source": "?livemode=4&starttime=${(b)yyyyMMdd'T'HHmm}00.00Z&endtime=${(e)yyyyMMdd'T'HHmm}00.00Z"
+      }
+    },
+    {
+      "name": "成都电信|IPTV🇨🇳盒子|专属直播",
+      "type": 0,
+      "url": "https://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@raw.githubusercontent.com/jinzhe333/jin/main/sichuan-telecom.m3u",
+      "ua": "okhttp",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "四川成都电信|IPTV🇨🇳域名版|专属直播",
+      "type": 0,
+      "url": "https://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@raw.githubusercontent.com/jinzhe333/jin/main/sichuan-telecom-domain.m3u",
+      "ua": "okhttp",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "四川电信IPTV🇨🇳|直播",
+      "type": 0,
+      "url": "http://gc.gt.tc/o/i/peanmq.txt",
+      "ua": "okhttp",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "📡心魔直播",
+      "type": 0,
+      "url": "https://www.9kds.com/tool/txt/files/yiwu369/ku9.txt",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.eu.org/logo/{name}.png",
       "playerType": 2,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang) "
+      "timeout": 10
     },
     {
-      "name": "📡4K直播",
+      "name": "🗼广东电信iptv",
       "type": 0,
-      "url": "https://10156.kstore.space/zb/%E5%9B%BD%E5%86%854K%E6%BB%A1%E8%A1%80HDR5.1%E6%9E%81%E9%99%90%E6%9D%BE%E8%A7%86HAMI%E7%9B%B4%E6%92%AD%E6%BA%90.txt"
+      "url": "https://gitee.com/hw2837/iptv/raw/master/iptv",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.eu.org/logo/{name}.png",
+      "playerType": 2,
+      "timeout": 10
     },
     {
-      "name": "📡咪咕直播",
+      "name": "猫🐱TV1|7天内观看自动续期|直播资源bot|jinzhe",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
-      "ua": "okHttp/Mod-1.1.0"
+      "url": "https://live.catvod.com/playlist.m3u?tk=d9031ba9bd27bb5e8724c10f576f526d",
+      "ua": "Goiptv/8.8.8",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "http://127.0.0.1:10079/p/0/proxy/https://cdn.jsdmirror.com/gh/fanmingming/live@master/tv/{name}.png"
+    },
+    {
+      "name": "猫🐱TV2|7天内观看自动续期|直播资源bot|feifan",
+      "type": 0,
+      "url": "https://live.catvod.com/playlist.m3u?tk=c5c5d72a8385175c884ca33620c7ba38",
+      "ua": "Goiptv/8.8.8",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "http://127.0.0.1:10079/p/0/proxy/https://cdn.jsdmirror.com/gh/fanmingming/live@master/tv/{name}.png"
+    },
+    {
+      "name": "🌈凤凰MoMo|🇨🇳四川成都本地频道",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jn950/live/refs/heads/main/tv/pllive.txt",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.eu.org/logo/{name}.png",
+      "playerType": 2,
+      "timeout": 10
+    },
+    {
+      "name": "全球❤央卫视|🇭🇰🇲🇴🇼🇸直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/tianze889/dstvupn/refs/heads/main/tvupan.txt",
+      "ua": "okhttp",
+      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png",
+      "catchup": {
+        "type": "append",
+        "source": "?livemode=4&starttime=${(b)yyyyMMdd'T'HHmm}00.00Z&endtime=${(e)yyyyMMdd'T'HHmm}00.00Z"
+      }
     },
     {
       "name": "📡虎牙",
@@ -866,91 +1126,6 @@
       "type": 0,
       "url": "https://sub.ottiptv.cc/yylunbo.m3u",
       "ua": ""
-    },
-    {
-      "name": "BY直播",
-      "type": 0,
-      "playerType": 2,
-      "url": "https://tvbox.603579.xyz:2086/files/cc.txt",
-      "ua": "okhttp",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/https://epg.myxcwh.com/?ch={name}&date={date}",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/https://gcore.jsdelivr.net/gh/taksssss/tv/icon/.png/{name}.png"
-    },
-    {
-      "name": "飞龙TV",
-      "type": 0,
-      "url": "https://9507.kstore.space/%E9%A3%9E%E9%BE%99TV+%281%29.txt",
-      "ua": "okhttp",
-      "epg": "https://epg.cdn.loc.cc?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "1|CHINATV",
-      "type": 0,
-      "url": "https://live.264788.xyz/sub/02RvMQV9hNNTjJahvCwMRfj4TdmmBb/txt",
-      "ua": "okhttp/3.15",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png",
-      "catchup": {
-        "type": "append",
-        "source": "?livemode=4&starttime=${(b)yyyyMMdd'T'HHmm}00.00Z&endtime=${(e)yyyyMMdd'T'HHmm}00.00Z"
-      }
-    },
-    {
-      "name": "2|CHINATV",
-      "type": 0,
-      "url": "https://live.264788.xyz/sub/02RhTKUCdG8yCiG9T9s13f8x9vgZDH",
-      "ua": "okhttp/3.15",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png",
-      "catchup": {
-        "type": "append",
-        "source": "?livemode=4&starttime=${(b)yyyyMMdd'T'HHmm}00.00Z&endtime=${(e)yyyyMMdd'T'HHmm}00.00Z"
-      }
-    },
-    {
-      "name": "青羊区IPTV4k",
-      "type": 0,
-      "playerType": 2,
-      "url": "https://proxy.yeyuqiufeng.cn/https://9507.kstore.space/channels_171.121.157.8888_.m3u.m3u8",
-      "ua": "okhttp",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/https://epg.myxcwh.com/?ch={name}&date={date}",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "Jack港澳台",
-      "type": 0,
-      "url": "https://smart.946985.filegear-sg.me/sub.php?user=tgjinzhe333",
-      "playerType": 2,
-      "ua": "okhttp/3.15",
-      "epg": "https://content.stream-link.org/epg/8919b318-c7d2-40de-858b-df79e7a4c32a/guide.xml",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/https://itv-tb.myukj.cn/logo/{name}.png"
-    },
-    {
-      "name": "浙江IPTV灰度测试",
-      "type": 0,
-      "url": "https://10156.kstore.space/zb/myxcwh_itv.m3u",
-      "ua": "85a0ba16e76e62f4",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/https://epg.myxcwh.com/?ch={name}&date={date}",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/https://itv-tb.myukj.cn/logo/{name}.png"
-    },
-    {
-      "name": "kx2025整合直播",
-      "type": 0,
-      "url": "./zb/kx2025.txt",
-      "ua": "haotv",
-      "epg": "http://127.0.0.1:10079/p/0/proxy/https://assets.livednow.com/epg.xml",
-      "logo": "http://127.0.0.1:10079/p/0/proxy/https://assets.livednow.com/epg.xml/logo/{name}.png"
-    },
-    {
-      "name": "APTV",
-      "type": 0,
-      "url": "https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.iill.top/logo/{name}.png",
-      "ua": "okhttp/3.15,AptvPlayer/1.4.0",
-      "timeout": 10,
-      "playerType": 2
     }
   ]
 }
