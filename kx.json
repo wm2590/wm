@@ -4,36 +4,6 @@
   "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
   "sites": [
     {
-      "key": "直播py",
-      "name": "📺电视直播|PY",
-      "type": 3,
-      "api": "./py/直播.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0
-    },
-    {
-      "key": "youtube|py",
-      "name": "🔍🤡油管|PY",
-      "type": 3,
-      "api": "./py/youtube-sabr-1.0.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0
-    },
-    {
-      "key": "红果短剧",
-      "name": "红果🍓短剧|PY",
-      "type": 3,
-      "api": "./py/红果-合并集数带弹幕版-修复.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0
-    },
-    {
       "key": "FakeAi115Share",
       "name": "❤️115┃分享‍",
       "type": 3,
